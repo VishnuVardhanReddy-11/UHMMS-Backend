@@ -2,10 +2,11 @@ spring:
   application:
     name: uhmms
 
+
   datasource:
-    url: jdbc:postgresql://localhost:5432/uhmms
-    username: postgres
-    password: Vishnu@2005
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/uhmms}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:Vishnu@2005}
     driver-class-name: org.postgresql.Driver
 
   security:
